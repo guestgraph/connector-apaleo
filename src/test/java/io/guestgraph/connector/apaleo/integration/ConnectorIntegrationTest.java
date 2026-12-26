@@ -91,7 +91,7 @@ public abstract class ConnectorIntegrationTest {
   protected static final List<Connection> CONNECTIONS = List.of(ALPHA, BETA);
   protected static final String OPS_TOKEN = "ops-token";
 
-  static final PostgreSQLContainer<?> POSTGRES = new PostgreSQLContainer<>("postgres:18");
+  static final PostgreSQLContainer<?> POSTGRES = new PostgreSQLContainer<>("postgres:19");
   static final WireMockServer APALEO =
       new WireMockServer(WireMockConfiguration.options().dynamicPort());
   static final WireMockServer ENGINE =
